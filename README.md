@@ -138,7 +138,7 @@ This website is compatible with:
 
 B.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)
 
-GitHub: https://github.com/Sairam07-19
+GitHub: https://github.com/sairam0719
 
 ---
 
